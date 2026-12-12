@@ -2,11 +2,11 @@
 <Manifest>
   <ID>phone_dtmf</ID>
   <Name>电话 DTMF 按键系统</Name>
-  <Author>RealRegulars</Author>
-  <ModVersion>0.1.0</ModVersion>
+  <Author>Anomaly</Author>
+  <ModVersion>0.1.1</ModVersion>
   <Description>给电话增加 DTMF 按键协议：通话中按数字键选择服务。其他模组可注册“代码 → 回调”，由本 mod 统一处理输入、菜单提示与防冲突。</Description>
   <GameVersions>
-    <Version>0.46</Version>
+    <Version>1.0.1.5</Version>
   </GameVersions>
   <Prerequisites />
   <Assemblies>

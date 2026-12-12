@@ -9,6 +9,12 @@ DLL         PhoneDTMF.dll
 安装目录    Mods/PhoneDTMF
 ```
 
+## 工坊与演示
+
+- Steam 创意工坊：https://steamcommunity.com/sharedfiles/filedetails/?id=3854719387
+- 《深空友人帐》：https://steamcommunity.com/sharedfiles/filedetails/?id=3854719666
+- 演示视频：https://www.bilibili.com/video/BV1zDyczAEPS
+
 ## 仓库结构
 
 ```text

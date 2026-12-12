@@ -4,7 +4,7 @@
   <Name>电话 DTMF 按键系统</Name>
   <Author>Anomaly</Author>
   <ModVersion>0.1.1</ModVersion>
-  <Description>给电话增加 DTMF 按键协议：通话中按数字键选择服务。其他模组可注册“代码 → 回调”，由本 mod 统一处理输入、菜单提示与防冲突。</Description>
+  <Description>电话 DTMF 按键框架：通话中按数字键选择服务，其他模组可注册“代码 → 回调”。本模组本身只是一个框架，作者自己基于它制作的模组是《深空友人帐》。本模组面向希望复用这套框架的开发者，请参考 GitHub 仓库：https://github.com/WykAnomaly/PhoneDTMF；《深空友人帐》：https://github.com/WykAnomaly/DeepSpaceFriendBook</Description>
   <GameVersions>
     <Version>1.0.1.5</Version>
   </GameVersions>
